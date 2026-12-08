@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keyne Mendonça do Carmo — Supervisor de Planejamento | Estaleiro Juruá</title>
+<meta name="description" content="Portfólio de Keyne Mendonça do Carmo, Engenheiro Eletricista e Supervisor de Planejamento no Estaleiro Juruá, em Manaus. Planejamento e controle, operações industriais, gestão de processos e Power BI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050f1a;--bg2:#081a2c;--card:rgba(255,255,255,.045);--line:rgba(125,211,252,.16);--text:#e8f1f8;--muted:#9fb4c6;--teal:#2dd4bf;--sky:#38bdf8;--amber:#fbbf24}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1100px 550px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(900px 500px at -10% 25%,rgba(45,212,191,.14),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg));color:var(--text);line-height:1.65}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(5,15,26,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.logo{font-family:Sora,sans-serif;font-weight:800;letter-spacing:.04em}
+.logo span{color:var(--teal)}
+.links{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:.85rem;color:var(--teal);font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin:20px 0 14px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:620px}
+.cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:12px;font-weight:600;font-size:.95rem;transition:.2s}
+.btn.primary{background:linear-gradient(90deg,var(--teal),var(--sky));color:#04202b}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(45,212,191,.28)}
+.btn.ghost{border:1px solid var(--line);background:var(--card)}
+.btn.ghost:hover{border-color:var(--teal)}
+.portrait{position:relative;justify-self:center}
+.portrait img{width:min(320px,72vw);aspect-ratio:1;object-fit:cover;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.portrait::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(45,212,191,.35);border-radius:28px;z-index:-1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:8px 0 30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center}
+.stat b{font-family:Sora,sans-serif;font-size:1.7rem;color:var(--teal);display:block}
+.stat span{color:var(--muted);font-size:.86rem}
+section{padding:58px 0}
+.kicker{color:var(--amber);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+section h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 18px}
+.lead{color:var(--muted);max-width:780px}
+.feature{margin-top:30px;background:linear-gradient(135deg,rgba(45,212,191,.14),rgba(56,189,248,.07));border:1px solid rgba(45,212,191,.35);border-radius:24px;padding:34px}
+.feature h3{font-size:1.45rem;margin-bottom:6px}
+.feature .role{color:var(--teal);font-weight:600}
+.feature p{color:var(--muted);margin-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.pill{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:6px 13px;font-size:.85rem}
+.timeline{margin-top:34px;border-left:2px solid var(--line);padding-left:28px;display:grid;gap:26px}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.job::before{content:"";position:absolute;left:-37px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--sky)}
+.job.now::before{border-color:var(--teal);box-shadow:0 0 14px rgba(45,212,191,.7)}
+.job h3{font-size:1.08rem}
+.job .meta{color:var(--sky);font-size:.88rem;font-weight:600;margin:3px 0 8px}
+.job p{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:1.02rem;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:.93rem}
+.card ul{list-style:none}
+.card li{padding:4px 0}
+.contact{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:48px 26px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto}
+footer{padding:34px 0 44px;color:var(--muted);font-size:.88rem;text-align:center;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:54px}.portrait{order:-1}.stats{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#">KEYNE<span>.</span></a>
+<div class="links"><a href="#sobre">Sobre</a><a href="#jurua">Estaleiro Juruá</a><a href="#trajetoria">Trajetória</a><a href="#competencias">Competências</a><a href="#contato">Contato</a></div>
+</div></nav>
+
+<header class="wrap hero">
+<div>
+<span class="badge"><span class="dot"></span> Supervisor de Planejamento · Estaleiro Juruá</span>
+<h1>Keyne Mendonça<br>do <em>Carmo</em></h1>
+<p>Engenheiro Eletricista com trajetória em ambientes industriais, planejamento, qualidade, operações e gestão — evoluindo de funções técnicas para posições de liderança e coordenação, em Manaus, Amazonas.</p>
+<div class="cta">
+<a class="btn primary" href="#jurua">Minha atuação no Juruá</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/keyne-mendon%C3%A7a-do-carmo-38212a79/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<div class="portrait"><img src="foto.jpg" alt="Foto de Keyne Mendonça do Carmo"></div>
+</header>
+
+<div class="wrap stats">
+<div class="stat"><b>15+</b><span>anos de trajetória profissional</span></div>
+<div class="stat"><b>11</b><span>posições em indústria e gestão</span></div>
+<div class="stat"><b>PCP</b><span>planejamento e controle da produção</span></div>
+<div class="stat"><b>Power BI</b><span>indicadores e análise de dados</span></div>
+</div>
+
+<section id="sobre" class="wrap reveal">
+<p class="kicker">Sobre</p>
+<h2>Eficiência operacional,<br>com visão de engenharia e gestão</h2>
+<p class="lead">Profissional orientado a resultados, com perfil analítico e foco em eficiência operacional, redução de custos, melhoria de processos e desenvolvimento de equipes. Experiência em gestão pública e privada, gestão de projetos, planejamento estratégico e liderança de equipes multidisciplinares — com passagem por Jabil, Unicoba, Andrade Gutierrez e LG Electronics.</p>
+</section>
+
+<section id="jurua" class="wrap reveal">
+<p class="kicker">Destaque atual</p>
+<h2>Estaleiro Juruá</h2>
+<div class="feature">
+<p class="role">Supervisor de Planejamento · desde outubro de 2025</p>
+<h3>Planejamento e controle no coração da operação</h3>
+<p>Atuação no planejamento e controle das atividades de produção, acompanhamento das operações, análise de indicadores, otimização de recursos, redução de custos e melhoria contínua dos processos produtivos. Antes, como Analista de Planejamento (junho a outubro de 2025), já trabalhava com planejamento e controle da produção e busca por eficiência no estaleiro.</p>
+<div class="pills">
+<span class="pill">Planejamento e controle da produção</span><span class="pill">Indicadores de desempenho</span><span class="pill">Otimização de recursos</span><span class="pill">Redução de custos</span><span class="pill">Melhoria contínua</span><span class="pill">Power BI</span>
+</div>
+</div>
+</section>
+
+<section id="trajetoria" class="wrap reveal">
+<p class="kicker">Trajetória</p>
+<h2>Experiência profissional</h2>
+<div class="timeline">
+<article class="job now"><h3>Supervisor de Planejamento — Estaleiro Juruá</h3><p class="meta">out de 2025 — o momento · Manaus, AM</p><p>Planejamento e controle das atividades de produção, acompanhamento das operações, análise de indicadores, otimização de recursos, redução de custos e melhoria contínua.</p></article>
+<article class="job now"><h3>Analista de Planejamento — Estaleiro Juruá</h3><p class="meta">jun de 2025 — out de 2025 · Manaus, AM</p><p>Planejamento e controle das atividades de produção e acompanhamento das operações do estaleiro.</p></article>
+<article class="job"><h3>Coordenador de Projetos — AADESAMAZONAS</h3><p class="meta">jan de 2023 — mai de 2025 · Manaus, AM</p><p>Coordenação e gestão de projetos estratégicos, metas, indicadores, relatórios técnicos e suporte à tomada de decisões.</p></article>
+<article class="job"><h3>Gerente de Patrimônio — SEJEL</h3><p class="meta">jan de 2022 — jan de 2023 · Manaus, AM</p><p>Gestão e controle patrimonial, inventário de bens, processos administrativos e controle documental.</p></article>
+<article class="job"><h3>Chefe de Departamento — SEAS Amazonas</h3><p class="meta">jan de 2019 — jan de 2022 · Manaus, AM</p><p>Gestão administrativa, planejamento operacional, coordenação de equipes e apoio à execução de políticas públicas.</p></article>
+<article class="job"><h3>Diretor — SEAS Amazonas</h3><p class="meta">mai de 2018 — jan de 2019 · Amazonas</p><p>Gestão administrativa, coordenação de equipes, planejamento estratégico e melhoria de processos institucionais.</p></article>
+<article class="job"><h3>Dirigente da Unidade de Desenvolvimento de Sistemas — SEAS</h3><p class="meta">jan de 2018 — mai de 2018 · Amazonas</p><p>Desenvolvimento e implantação de sistemas, automação de rotinas administrativas e gestão da informação.</p></article>
+<article class="job"><h3>Gerente de Produção — LG Electronics</h3><p class="meta">out de 2016 — jan de 2018 · Manaus, AM</p><p>Gestão da produção, planejamento operacional, indicadores, qualidade, redução de custos e liderança de equipes industriais.</p></article>
+<article class="job"><h3>Gerente de Projetos — Andrade Gutierrez</h3><p class="meta">jul de 2014 — set de 2016 · Manaus, AM</p><p>Gestão de projetos de engenharia, acompanhamento físico-financeiro, equipes, riscos, qualidade e resultados.</p></article>
+<article class="job"><h3>Engenheiro Eletricista — Unicoba</h3><p class="meta">out de 2013 — jul de 2014 · Manaus e Região</p><p>Engenharia elétrica, manutenção industrial, automação, comandos elétricos e análise de falhas.</p></article>
+<article class="job"><h3>Engenheiro de Processos — Jabil</h3><p class="meta">mai de 2011 — jun de 2013 · Manaus e Região</p><p>Engenharia de processos industriais, otimização da produção, qualidade, indicadores e automação.</p></article>
+</div>
+</section>
+
+<section id="competencias" class="wrap reveal">
+<p class="kicker">Competências</p>
+<h2>O que eu entrego</h2>
+<div class="pills">
+<span class="pill">Gestão de projetos</span><span class="pill">Planejamento estratégico</span><span class="pill">Liderança de equipes</span><span class="pill">Gestão da qualidade</span><span class="pill">Melhoria de processos</span><span class="pill">KPIs</span><span class="pill">Power BI</span><span class="pill">Microsoft Excel</span><span class="pill">Gestão de operações</span><span class="pill">Planejamento de produção</span><span class="pill">Engenharia de processos</span><span class="pill">Automação industrial</span><span class="pill">Manutenção industrial</span><span class="pill">Análise de dados</span><span class="pill">Gestão de custos</span><span class="pill">ISO 9001</span><span class="pill">Lean Manufacturing</span><span class="pill">Six Sigma</span><span class="pill">Kaizen</span><span class="pill">Indústria 4.0</span><span class="pill">IoT</span><span class="pill">CLP</span><span class="pill">Engenharia elétrica</span><span class="pill">Gestão pública</span>
+</div>
+<div class="grid">
+<div class="card"><h3>Formação</h3><ul>
+<li><b>Unyleya</b> — MBA em Engenharia de Software (2023 — o momento)</li>
+<li><b>UEA</b> — Pós-graduação em Gestão da Qualidade (2014 — 2016)</li>
+<li><b>ULBRA</b> — Bacharelado em Direito (2008 — 2013)</li>
+</ul></div>
+<div class="card"><h3>Certificações</h3><ul>
+<li>Auditor Interno ISO 9001:2015 — Instituto Alpha de Educação (jun de 2025)</li>
+<li>Excel do Básico ao Avançado — Udemy (mar de 2025)</li>
+</ul></div>
+<div class="card"><h3>Idiomas</h3><ul>
+<li>Português — nativo ou bilíngue</li>
+<li>Inglês — profissional completo</li>
+</ul></div>
+</div>
+</section>
+
+<section id="contato" class="wrap reveal">
+<div class="contact">
+<p class="kicker">Contato</p>
+<h2>Vamos conversar?</h2>
+<p>Interesse em planejamento e controle de produção (PCP), operações industriais, gestão de processos, engenharia e gestão da qualidade.</p>
+<div class="cta" style="justify-content:center">
+<a class="btn primary" href="mailto:keyne@live.com">keyne@live.com</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/keyne-mendon%C3%A7a-do-carmo-38212a79/" target="_blank" rel="noopener">Perfil no LinkedIn</a>
+</div>
+</div>
+</section>
+
+<footer><div class="wrap">© 2026 Keyne Mendonça do Carmo · Manaus, Amazonas, Brasil</div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
