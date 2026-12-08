@@ -21,7 +21,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-
 .logo span{color:var(--teal)}
 .links{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
 .links a:hover{color:var(--text)}
-.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:.85rem;color:var(--teal);font-weight:600}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal)}
 .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin:20px 0 14px}
@@ -33,9 +33,10 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-
 .btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(45,212,191,.28)}
 .btn.ghost{border:1px solid var(--line);background:var(--card)}
 .btn.ghost:hover{border-color:var(--teal)}
-.portrait{position:relative;justify-self:center}
-.portrait img{width:min(320px,72vw);aspect-ratio:1;object-fit:cover;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
-.portrait::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(45,212,191,.35);border-radius:28px;z-index:-1}
+.portrait{position:relative;justify-self:center;overflow:hidden;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.portrait img{display:block;width:min(520px,92vw);aspect-ratio:4/3;object-fit:cover;object-position:68% center;filter:saturate(1.12) contrast(1.05);transform:scale(1.08);transition:transform .8s ease,filter .8s ease}
+.portrait:hover img{transform:scale(1.18);filter:saturate(1.22) contrast(1.08) brightness(1.03)}
+.portrait::after{content:"";position:absolute;inset:0;border-radius:28px;background:linear-gradient(160deg,rgba(45,212,191,.14),transparent 45%,rgba(5,15,26,.28));pointer-events:none}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:8px 0 30px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center}
 .stat b{font-family:Sora,sans-serif;font-size:1.7rem;color:var(--teal);display:block}
@@ -87,7 +88,7 @@ footer{padding:34px 0 44px;color:var(--muted);font-size:.88rem;text-align:center
 <a class="btn ghost" href="https://www.linkedin.com/in/keyne-mendon%C3%A7a-do-carmo-38212a79/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 </div>
-<div class="portrait"><img src="foto.jpg" alt="Foto de Keyne Mendonça do Carmo"></div>
+<div class="portrait"><img src="foto-palestrante.jpg" alt="Keyne Mendonça do Carmo apresentando o setor de Planejamento do Estaleiro Juruá"></div>
 </header>
 
 <div class="wrap stats">
