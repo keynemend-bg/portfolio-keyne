@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keynemend-bg.github.io/portfolio-keyne/sitemap.xml
